@@ -1,0 +1,214 @@
+/* ===== Login Page CSS ===== */
+body {
+  background-color: var(--color-black-6);
+  color: var(--color-white);
+  font-family: 'Space Grotesk', sans-serif;
+  min-height: 100vh;
+}
+
+/* ===== Header ===== */
+.header {
+  background: var(--color-black-6) !important;
+}
+
+.login-header .container-fluid > div {
+  justify-content: center !important;
+}
+
+.login-header .header-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===== Form Title ===== */
+.form-title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 40px;
+  letter-spacing: -0.5px;
+  color: var(--color-white);
+  text-align: center;
+}
+
+/* ===== Social Login Buttons ===== */
+.social-login-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.social-btn {
+  width: 100%;
+  min-height: 48px;
+  border: 1px solid var(--color-orange-6);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--color-orange-6);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: -0.25px;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 20px;
+  transition: all 0.2s ease;
+}
+
+.social-btn:hover {
+  background: var(--color-orange-6);
+  color: var(--color-white);
+  border-color: var(--color-orange-6);
+}
+
+.social-btn i {
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+/* ===== Divider with Text ===== */
+.divider-with-text {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 16px 0;
+}
+
+.divider-line {
+  flex: 1;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.divider-text {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 20px;
+  letter-spacing: -0.5px;
+  color: #ACACAA;
+  white-space: nowrap;
+}
+
+/* ===== Form Controls ===== */
+.form-label {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 24px;
+  letter-spacing: -0.25px;
+  color: var(--color-white);
+  margin-bottom: 6px;
+}
+
+.form-control {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 0;
+  color: var(--color-white);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 16px;
+  padding: 10px 0;
+  min-height: 48px;
+  transition: border-color 0.2s ease;
+}
+
+.form-control:focus {
+  background: transparent;
+  border-color: var(--color-orange-6);
+  color: var(--color-white);
+  box-shadow: none;
+}
+
+.form-control::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.form-group {
+  margin-bottom: 24px;
+}
+
+/* ===== Buttons ===== */
+.btn-primary {
+  background: var(--color-orange-6);
+  border: 1px solid var(--color-orange-6);
+  color: var(--color-white);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: -0.25px;
+  text-transform: uppercase;
+  border-radius: 999px;
+  padding: 10px 20px;
+  min-height: 48px;
+  transition: all 0.2s ease;
+}
+
+.btn-primary:hover {
+  background: var(--color-orange-5);
+  border-color: var(--color-orange-5);
+  color: var(--color-white);
+}
+
+.btn-primary:focus,
+.btn-primary:active {
+  background: var(--color-orange-6);
+  border-color: var(--color-orange-6);
+  color: var(--color-white);
+  box-shadow: none;
+}
+
+/* ===== Forgot Password Link ===== */
+.forgot-password-link {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: -0.25px;
+  color: var(--color-white);
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.forgot-password-link:hover {
+  color: var(--color-orange-6);
+}
+
+/* ===== Register Link ===== */
+.register-link {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: -0.25px;
+  color: var(--color-orange-6);
+  text-decoration: none;
+}
+
+.register-link:hover {
+  color: var(--color-white);
+}
+
+/* ===== Footer ===== */
+/* Footer styles are imported from index.css */
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .form-title {
+    font-size: 28px;
+    line-height: 36px;
+  }
+  
+  .social-btn {
+    font-size: 12px;
+    padding: 8px 16px;
+    min-height: 44px;
+  }
+  
+  .form-label,
+  .form-control {
+    font-size: 14px;
+  }
+}

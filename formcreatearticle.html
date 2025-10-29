@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create Article</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+    <link rel="stylesheet" href="css/index.css" />
+    <link rel="stylesheet" href="css/formcreatearticle.css" />
+  </head>
+
+  <body class="d-flex flex-column min-vh-100" style="background-color: var(--color-black-6);">
+    <!-- Header -->
+    <header class="create-article-header">
+      <div class="container-fluid px-5">
+        <div class="d-flex align-items-center justify-content-between">
+          <button
+            class="create-article-back-btn"
+            onclick="history.back()"
+          >
+            Quay lại
+          </button>
+          
+          <div class="create-article-logo">
+            <a href="index.html">
+              <img src="img/logoDarkGRID.png" alt="TheGRID" class="logo-img" />
+            </a>
+          </div>
+          
+          <button
+            class="btn__create--story create-article-create-btn"
+            disabled
+          >
+            <span>Tạo bài báo</span>
+            <i class="bi bi-plus"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow-1">
+      <div class="create-article-main">
+        <div class="create-article-form-container">
+          <h1 class="create-article-title">Tạo bài viết mới</h1>
+          
+          <!-- Tiêu đề bài báo -->
+          <div class="create-article-form-section">
+            <label for="title" class="create-article-form-label">Tiêu đề bài báo</label>
+            <input
+              type="text"
+              id="title"
+              maxlength="80"
+              class="create-article-form-input"
+              placeholder="Nhập tiêu đề bài báo"
+            />
+            <p class="create-article-form-help">Tối đa 80 ký tự</p>
+          </div>
+
+          <!-- Mô tả -->
+          <div class="create-article-form-section">
+            <label for="desc" class="create-article-form-label">Mô tả</label>
+            <textarea
+              id="desc"
+              maxlength="120"
+              class="create-article-form-textarea"
+              placeholder="Nhập mô tả nội dung bài báo"
+            ></textarea>
+            <p class="create-article-form-help">Tối đa 120 ký tự</p>
+          </div>
+
+          <!-- Chọn chủ đề -->
+          <div class="create-article-form-section">
+            <label class="create-article-form-label">Chọn chủ đề của bài báo</label>
+            <div id="categories" class="create-article-topic-selection"></div>
+          </div>
+
+          <!-- Ảnh bìa -->
+          <div class="create-article-form-section create-article-cover-section">
+            <div class="create-article-cover-content">
+              <div class="create-article-cover-info">
+                <label class="create-article-form-label">Thêm ảnh bìa</label>
+                <div class="create-article-upload-instructions">
+                  <p class="create-article-upload-text">Nhấn hoặc thả file vào đây để tải ảnh lên</p>
+                  <p class="create-article-upload-format">Chấp nhận định dạng: PNG, JPEG, PDF. Kích thước tối đa 100 MB</p>
+                </div>
+                <label for="coverInput" class="create-article-upload-btn">
+                  <i class="bi bi-upload"></i>
+                  <span>Chọn file</span>
+                  <input
+                    type="file"
+                    id="coverInput"
+                    accept="image/png,image/jpeg,application/pdf"
+                    hidden
+                  />
+                </label>
+              </div>
+              <div class="create-article-cover-preview">
+                <div class="create-article-image-placeholder" id="coverPreviewPlaceholder">
+                  <span>No Image</span>
+                </div>
+                <img id="coverPreview" alt="Preview" style="display: none;" />
+              </div>
+            </div>
+            
+            <div class="create-article-form-section" style="margin-top: 32px;">
+              <label for="coverUrl" class="create-article-form-label-small">Hoặc dán link ảnh bên ngoài (URL):</label>
+              <input
+                type="text"
+                id="coverUrl"
+                class="create-article-form-input"
+                placeholder="https://example.com/image.jpg"
+              />
+              <p class="create-article-form-help">Bạn có thể nhập URL ảnh từ web nếu không muốn tải ảnh lên.</p>
+            </div>
+          </div>
+
+          <!-- Nội dung chính -->
+          <div class="create-article-form-section">
+            <label for="content" class="create-article-form-label">Nội dung chính</label>
+            <textarea
+              id="content"
+              maxlength="1200"
+              class="create-article-form-textarea-large"
+              placeholder="Nhập chi tiết nội dung bài báo"
+            ></textarea>
+            <p class="create-article-form-help">Tối đa 1200 ký tự</p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-top">
+          <div class="footer-logo">
+            <img src="img/logoDarkGRID.png" alt="TheGRID" />
+          </div>
+          <div class="footer-social">
+            <a href="#" class="social-icon">f</a>
+            <a href="#" class="social-icon">i</a>
+            <a href="#" class="social-icon">in</a>
+            <a href="#" class="social-icon">→</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <div class="footer-nav">
+            <a href="#">Liên hệ</a>
+            <a href="#">Ủng hộ</a>
+            <a href="#">Nguyên tắc cộng đồng</a>
+            <a href="#">Về chúng tôi</a>
+            <a href="#">Tuyên bố đạo đức</a>
+            <a href="#">Cách chúng tôi đánh giá bài viết</a>
+          </div>
+          <div class="footer-sub-nav">
+            <a href="#">Cài đặt cookie</a>
+            <a href="#">Điều khoản</a>
+            <a href="#">Quyền riêng tư</a>
+            <a href="#">Chính sách cookie</a>
+            <a href="#">Câu hỏi thường gặp</a>
+            <a href="#">Khả năng sử dụng</a>
+            <a href="#">Trạng thái nền tảng</a>
+          </div>
+        </div>
+        <div class="footer-copyright">2025 .TheGRID</div>
+      </div>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/create.article.js"></script>
+  </body>
+</html>
